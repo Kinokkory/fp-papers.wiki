@@ -1,1 +1,5 @@
-Welcome to the fp-papers wiki!
+fp-papers wiki にようこそ！
+
+ここでは、関数型プログラミングに関する論文の日本語訳を Markdown によって書いていきます。
+
+この wiki は自由に編集してくださって構いません。ぜひ翻訳にご協力ください！
